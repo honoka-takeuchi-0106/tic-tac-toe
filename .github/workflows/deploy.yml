@@ -25,7 +25,7 @@ jobs:
           channel: stable
 
       - name: Build web
-        run: flet build web --base-url /tic-tac-toe/ --no-input -v
+        run: echo y | flet build web --base-url /tic-tac-toe/ -v
 
       - name: Add .nojekyll
         run: touch build/web/.nojekyll
