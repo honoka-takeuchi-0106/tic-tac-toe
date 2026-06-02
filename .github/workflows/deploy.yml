@@ -25,7 +25,7 @@ jobs:
         run: pip install flet-cli
 
       - name: Build web
-        run: flet build web --base-url /tic-tac-toe/
+        run: flet build web --base-url /tic-tac-toe/ --no-input -v
 
       - name: Add .nojekyll
         run: touch build/web/.nojekyll
